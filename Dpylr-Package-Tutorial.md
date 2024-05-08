@@ -36,7 +36,9 @@ The `dplyr` is commonly using to manipulate data for analysis. Given the phrase 
    desc() : paired with `arrange` function; displays column in descending order
 ```
 
-![(Data Bentobox)](dplyr%20image.png)
+
+![Dplyr](https://github.com/rchlrolle/R_final_project/assets/155335768/4a7e778f-eb3b-43ad-8fdc-b5b2250c7f32)
+
 
 ## Additional Features 2.1
 
@@ -84,9 +86,6 @@ analyzed_data <- student_data%>%
   filter(avg_math>70)%>%
   glimpse()
   
-  
-  
-
 ```
 
 # 3: Data Description
@@ -225,7 +224,7 @@ glimpse(join_salaries) # now full_time and part_time are doubles
   
 ```
 
-> Now it's time to time mean and median of `total_pay.` Also, add these columns together
+> Now it's time to find mean and median of `total_pay.` Also, add these columns together
 
 ```{r}
 #To include positions we had to add full_time and part_time with payroll dataset
@@ -281,9 +280,8 @@ p<-ggplot(data=complete_pay, mapping = aes(x = states, y = total_pay, color= sta
    #California looks the highest
   labs(title= "                                     Means Salaries of Each State", x = "States", y = "Count")
 p
-```
-![image](https://github.com/rchlrolle/R_final_project/assets/155335768/b81dad48-5d0b-4ac2-bbe2-899e48347364)
 
+```
 
 Since there are so many states, it is difficult for the end-user to see all of the points. There is a feature that we tried in the scatterplot, `coord_cartesian(xlim= c(0,30))`, allowing us to change and manipulate the length. But as shown, we needed at least two or more intervals. For a cleaner look, the `plotly` library was a great addition to our presentation.
 
